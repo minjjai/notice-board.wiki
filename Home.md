@@ -13,4 +13,4 @@
 
 ## 게시글 수정
 <img width="905" alt="화면 캡처 2023-03-10 112413" src="https://user-images.githubusercontent.com/113871969/224208183-dbc9716e-8f64-4819-b0ce-b535630aeacb.png">
-현재 라벨이름, 오타 수정됨
+현재 라벨이름
